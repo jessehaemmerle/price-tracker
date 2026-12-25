@@ -1,7 +1,7 @@
 {
 "store": "dm",
-"updatedAt": "2026-12-24T09:30:59.501Z",
-"day": 20811,
+"updatedAt": "2026-12-25T09:36:59.557Z",
+"day": 20812,
 "urlPrefix": "https://www.dm.at/p/",
 "imagePrefix": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/",
 "fields": ["id","name","brand","category","quantity","price","regularPrice","unitPrice","baseUnit","promo","url","image","previousPrice","changedDay","minPrice","maxPrice","firstSeenDay"],
@@ -10944,7 +10944,6 @@
 ["2481877","Lippenstift Super Stay Teddy Tint 15 Skinnydip, 5 ml","MAYBELLINE NEW YORK","Lippenstift","",1195,0,239000,"l","","d/2481877/maybelline-new-york-lippenstift-super-stay-teddy-tint-15-skinnydip","v1758233951/assets/pas/images/40505196-f138-4469-8ba8-8945f981d115/maybelline-new-york-lippenstift-super-stay-teddy-tint-15-skinnydip",0,20742,1195,1195,20742],
 ["2481878","Lippenstift Super Stay Teddy Tint 20 Mascara Tear, 5 ml","MAYBELLINE NEW YORK","Lippenstift","",1195,0,239000,"l","","d/2481878/maybelline-new-york-lippenstift-super-stay-teddy-tint-20-mascara-tear","v1758232572/assets/pas/images/3596439f-e6aa-4e25-9a57-e251d8c761af/maybelline-new-york-lippenstift-super-stay-teddy-tint-20-mascara-tear",0,20742,1195,1195,20742],
 ["2481880","Lippenstift Super Stay Teddy Tint 30 Coquettish, 5 ml","MAYBELLINE NEW YORK","Lippenstift","",1195,0,239000,"l","","d/2481880/maybelline-new-york-lippenstift-super-stay-teddy-tint-30-coquettish","v1758232607/assets/pas/images/5f9cddfe-e8a7-48d6-b314-ec729fdbb016/maybelline-new-york-lippenstift-super-stay-teddy-tint-30-coquettish",0,20742,1195,1195,20742],
-["2978465","Lippenstift Super Stay Teddy Tint 35 July Forever, 5 ml","MAYBELLINE NEW YORK","Lippenstift","",595,1195,119000,"l","Aktion","d/2978465/maybelline-new-york-lippenstift-super-stay-teddy-tint-35-july-forever","v1758232585/assets/pas/images/3c4a677c-d4d6-4f31-a9d1-c433734bfe1d/maybelline-new-york-lippenstift-super-stay-teddy-tint-35-july-forever",0,20804,595,1195,20742],
 ["2481881","Lippenstift Super Stay Teddy Tint 40 Petalcore, 5 ml","MAYBELLINE NEW YORK","Lippenstift","",1195,0,239000,"l","","d/2481881/maybelline-new-york-lippenstift-super-stay-teddy-tint-40-petalcore","v1758232507/assets/pas/images/96d705af-951a-40d9-9b13-b5da9fedf9db/maybelline-new-york-lippenstift-super-stay-teddy-tint-40-petalcore",0,20742,1195,1195,20742],
 ["2481882","Lippenstift Super Stay Teddy Tint 45 Pinky Promise, 5 ml","MAYBELLINE NEW YORK","Lippenstift","",1195,0,239000,"l","","d/2481882/maybelline-new-york-lippenstift-super-stay-teddy-tint-45-pinky-promise","v1758234136/assets/pas/images/069523eb-4a2f-41d3-ab5d-642c4336e60f/maybelline-new-york-lippenstift-super-stay-teddy-tint-45-pinky-promise",0,20742,1195,1195,20742],
 ["3044356","Lippenstift Super Stay Teddy Tint 50 Wild at Heart, 5 ml","MAYBELLINE NEW YORK","Lippenstift","",1195,0,239000,"l","","d/3044356/maybelline-new-york-lippenstift-super-stay-teddy-tint-50-wild-at-heart","v1747407952/assets/pas/images/4112ea40-66fc-4fce-9e05-d5874072b7ae/maybelline-new-york-lippenstift-super-stay-teddy-tint-50-wild-at-heart",0,20742,1195,1195,20742],
