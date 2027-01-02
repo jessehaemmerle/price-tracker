@@ -1,7 +1,7 @@
 {
 "store": "dm",
-"updatedAt": "2027-01-01T10:17:38.529Z",
-"day": 20819,
+"updatedAt": "2027-01-02T09:40:06.695Z",
+"day": 20820,
 "urlPrefix": "https://www.dm.at/p/",
 "imagePrefix": "https://products.dm-static.com/images/f_auto,q_auto,c_fit,h_320,w_320/",
 "fields": ["id","name","brand","category","quantity","price","regularPrice","unitPrice","baseUnit","promo","url","image","previousPrice","changedDay","minPrice","maxPrice","firstSeenDay"],
